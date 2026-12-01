@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amar Dokan – Online Order</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <h1 id="shopName"></h1>
+      <p id="tagline"></p>
+    </div>
+    <button class="cart-btn" id="openCart">Cart <span id="cartCount">0</span></button>
+  </header>
+
+  <nav class="tabs" id="tabs">
+    <button class="active" data-cat="all">Sob</button>
+    <button data-cat="food">Khabar</button>
+    <button data-cat="shop">Dokaner jinish</button>
+  </nav>
+
+  <main>
+    <ul class="grid" id="grid"></ul>
+  </main>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>Apnar order</h2>
+      <button id="closeCart" aria-label="Close">&times;</button>
+    </div>
+    <ul id="cartList"></ul>
+    <p class="empty" id="empty">Cart khali. Kichu add korun.</p>
+    <div class="totals" id="totals"></div>
+    <form id="orderForm">
+      <input name="name" placeholder="Apnar naam" required>
+      <input name="phone" type="tel" placeholder="Mobile number" required>
+      <textarea name="address" placeholder="Puro thikana (bari, road, area)" rows="2" required></textarea>
+      <button type="submit" class="send">WhatsApp-e order pathan</button>
+    </form>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
